@@ -1,0 +1,6 @@
+source,bert-preprocessed-finetune-lr5e-05-required-dropout03,bert-raw-finetune-lr5e-05-required-dropout03,lstm-preprocessed-scratch-lr0.003-lstm-hidden128,lstm-raw-scratch-lr0.003-lstm-hidden128,rnn-preprocessed-scratch-lr0.003-rnn-hidden128,rnn-raw-scratch-lr0.003-rnn-hidden128,roberta-preprocessed-finetune-lr5e-05-required-dropout03,roberta-raw-finetune-lr2e-05-alt_single_layer-althead7681
+finance,0.971,0.979,0.954,0.951,0.91,0.877,0.985,0.99
+medicine,0.984,0.994,0.986,0.986,0.982,0.951,0.994,0.998
+open_qa,0.937,0.973,0.857,0.916,0.732,0.766,0.945,0.989
+reddit_eli5,0.989,0.991,0.96,0.979,0.901,0.919,0.986,1.0
+wiki_csai,0.909,0.906,0.864,0.878,0.793,0.759,0.935,0.989

@@ -1,0 +1,3 @@
+scheme,train_rows,val_rows,test_rows,train_questions,test_questions,test_rows_whose_question_is_in_train,pct_test_rows_question_in_train,questions_shared_train_test,answers_shared_train_test
+question+answer-group,33394,4742,9594,16331,4687,0,0.0,0,0
+row-level,33411,4773,9546,21265,8472,6760,70.82,6648,594

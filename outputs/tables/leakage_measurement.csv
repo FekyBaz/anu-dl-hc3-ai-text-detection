@@ -1,0 +1,11 @@
+measurement,train_acc,test_acc,test_f1,n_train,n_test
+answer only / row-level split,0.988,0.9721,0.9721,33411,9546
+answer only / question-level split,0.9882,0.9732,0.9731,33394,9594
+question+answer / row-level split,0.987,0.9692,0.9692,33411,9546
+question+answer / question-level split,0.9875,0.9714,0.9712,33394,9594
+"row-level, test rows whose question WAS in train",,0.972,,33411,6760
+"row-level, test rows whose question was NOT in train",,0.9724,,33411,2786
+"row-level, test rows whose identical answer IS in train",,0.995,,33411,604
+"row-level, test rows whose identical answer is not in train",,0.9706,,33411,8942
+question only / row-level split,0.6272,0.206,0.2018,33411,9546
+question only / question-level split,0.5,0.5,0.0,33394,9594
