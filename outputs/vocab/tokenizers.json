@@ -1,0 +1,12 @@
+{
+  "bert": {
+    "model_name": "bert-base-uncased",
+    "max_len": 128,
+    "unfreeze_layers": 4
+  },
+  "roberta": {
+    "model_name": "roberta-base",
+    "max_len": 128,
+    "unfreeze_layers": 4
+  }
+}
